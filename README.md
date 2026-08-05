@@ -1,33 +1,28 @@
-# Portafolio de Aprendiz
+# \# Portafolio de Aprendiz
 
+# 
 
+Proyecto académico desarrollado durante la formación ADSO SENA para aprender Git y GitHub.
 
+#### 
 
+#### \## Tecnologías
 
+# 
 
+\* Python
 
-# Mi proyecto
+\* Git
 
+\* GitHub
 
+# 
 
+#### \## Autor
 
+# 
 
+Juan Carlos Yara Camelo
 
-## Descripción
-
-
-
-
-
-* Python
-* Java
-* GitHub
-
-
-
-
-
-
-
-https://github.com/ju04n
+# 
 
