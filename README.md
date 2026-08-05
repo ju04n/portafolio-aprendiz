@@ -6,7 +6,7 @@ Proyecto académico desarrollado durante la formación ADSO SENA para aprender G
 
 #### 
 
-#### Tecnologías
+## Tecnologías
 
 # 
 
@@ -18,11 +18,11 @@ GitHub
 
 # 
 
-#### Autor
+## Autor
 
 # 
 
-Juan Carlos Yara Camelo
+### Juan Carlos Yara Camelo
 
 # 
 
