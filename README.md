@@ -3,8 +3,7 @@
 #
 
 Proyecto académico desarrollado durante la formación ADSO SENA para aprender Git y GitHub.
-
-#### 
+ 
 
 ## Tecnologías
 
@@ -25,4 +24,3 @@ GitHub
 ### Juan Carlos Yara Camelo
 
 # 
-
