@@ -1,24 +1,24 @@
-# \# Portafolio de Aprendiz
+# Portafolio de Aprendiz
 
-# 
+#
 
 Proyecto académico desarrollado durante la formación ADSO SENA para aprender Git y GitHub.
 
 #### 
 
-#### \## Tecnologías
+#### Tecnologías
 
 # 
 
-\* Python
+Python
 
-\* Git
+Git
 
-\* GitHub
+GitHub
 
 # 
 
-#### \## Autor
+#### Autor
 
 # 
 
